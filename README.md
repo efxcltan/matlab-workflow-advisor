@@ -41,7 +41,9 @@ This example uses the follow system setup:
    - EFINIX® Efinity® IDE 2026.1.132 Release
    - MATLAB® R2025b Update-3 Installation
 
-      Check [Important Links](#important-links) for the download pages.
+   **Note**: Check [Important Links](#important-links) for the download pages.
+   
+   **Note**: This project has been tested on Linux. Validation on Windows is pending.
 
 2. The Efinix Workflow directory structure:
 
